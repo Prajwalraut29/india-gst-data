@@ -1,3 +1,41 @@
+# india-gst: GSTIN validator, GST calculator & e-way bill limits for India
+
+[![npm](https://img.shields.io/npm/v/india-gst.svg)](https://www.npmjs.com/package/india-gst)
+
+A zero-dependency JavaScript package **and** free JSON/CSV GST data for India.
+
+```bash
+npm install india-gst
+```
+
+```js
+import { validateGstin, calculateGst, ewayBillLimit } from 'india-gst'
+
+validateGstin('27AAPFU0939F1ZV')
+// { valid: true, state: 'Maharashtra', pan: 'AAPFU0939F', entityType: 'Partnership Firm / LLP', ... }
+
+calculateGst(10000, 18)                                  // same state → CGST + SGST
+// { taxable: 10000, cgst: 900, sgst: 900, igst: 0, gst: 1800, total: 11800 }
+
+calculateGst(1050, 5, { inclusive: true, interState: true })   // remove GST, IGST
+// { taxable: 1000, cgst: 0, sgst: 0, igst: 50, gst: 50, total: 1050 }
+
+ewayBillLimit('Punjab').intra_state_limit_inr            // 100000
+```
+
+| Function | What it does |
+|---|---|
+| `validateGstin(gstin)` | Checks length, format, state code and the mod-36 check character, and returns the state, PAN and entity type. Works offline; it can't tell whether a GSTIN is currently registered (only the GST portal can). |
+| `gstinCheckDigit(first14)` | Computes the 15th (check) character |
+| `calculateGst(amount, rate, { inclusive, interState })` | Adds or removes GST with a CGST/SGST or IGST split, rounded to paise |
+| `ewayBillLimit(state)` | E-way bill rule for a state, by name, slug or GST code |
+| `stateFromCode(code)` | `'27'` → `'Maharashtra'` |
+| `GST_RATES`, `STATE_CODES`, `EWAY_BILL_LIMITS` | The raw data |
+
+Try the same tools in the browser, free: [GSTIN validator](https://invoicemitra.in/gstin-validator) · [GST calculator](https://invoicemitra.in/gst-calculator) · [GST invoice generator](https://invoicemitra.in/invoice-generator).
+
+---
+
 # India GST Data: e-way bill limits, GST state codes, rates, HSN & SAC
 
 Free, machine-readable GST reference data for India, in **JSON and CSV**:
@@ -95,4 +133,5 @@ Figures come from CBIC and state GST notifications, cited per state in the `noti
 
 ## License
 
-Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to use, including commercially. Please credit **"Invoice Mitra (https://invoicemitra.in)"** with a link.
+- **Code** (`index.js`, `index.d.ts`): MIT
+- **Data** (`data/`, `data.js`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Free to use, including commercially. Please credit **"Invoice Mitra (https://invoicemitra.in)"** with a link.

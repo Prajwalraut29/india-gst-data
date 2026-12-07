@@ -1,0 +1,22 @@
+{
+  "name": "india-gst",
+  "version": "1.0.0",
+  "description": "GSTIN validator, GST calculator (CGST/SGST/IGST), GST state codes and state-wise e-way bill limits for India. Zero dependencies.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./data/*": "./data/*"
+  },
+  "files": ["index.js", "index.d.ts", "data.js", "data/", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=16" },
+  "scripts": { "test": "node test.js" },
+  "keywords": ["gst", "gstin", "gstin-validator", "india", "gst-calculator", "e-way-bill", "eway-bill", "hsn", "sac", "cgst", "sgst", "igst", "invoice", "tax"],
+  "homepage": "https://invoicemitra.in",
+  "repository": { "type": "git", "url": "git+https://github.com/Prajwalraut29/india-gst-data.git" },
+  "bugs": { "url": "https://github.com/Prajwalraut29/india-gst-data/issues" },
+  "author": "Prajwal Raut (https://invoicemitra.in)",
+  "license": "(MIT AND CC-BY-4.0)"
+}
