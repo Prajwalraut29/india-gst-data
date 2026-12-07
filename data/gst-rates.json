@@ -1,0 +1,13 @@
+{
+  "slabs_percent": [
+    0,
+    0.25,
+    3,
+    5,
+    18,
+    40
+  ],
+  "as_of": "Post GST 2.0 (rates effective 22 Sep 2025)",
+  "note": "GST 2.0, effective 22 September 2025, retired the 12% and 28% slabs and folded compensation cess into the headline rate. Rates are still not 1:1 with the heading: the same heading can be Nil / 3% / 5% / 18% / 40% depending on conditions (ITC, specified premises, value thresholds, pre-packaged, etc.). Apparel is 5% up to Rs 2,500 per piece and 18% above it; hotel rooms are Nil below Rs 1,000, 5% without ITC from Rs 1,000 to Rs 7,500, and 18% above Rs 7,500. Always confirm the rate on the GST portal before hard-coding.",
+  "calculator": "https://invoicemitra.in/gst-calculator"
+}

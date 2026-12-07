@@ -1,0 +1,98 @@
+section,section_name,chapter,chapter_name
+I,Live animals & animal products,01,Live animals
+I,Live animals & animal products,02,Meat and edible offal
+I,Live animals & animal products,03,"Fish, crustaceans, molluscs"
+I,Live animals & animal products,04,"Dairy, eggs, honey, edible animal products"
+I,Live animals & animal products,05,"Other animal products (hair, bones, ivory raw, etc.)"
+II,Vegetable products,06,"Live plants, cut flowers"
+II,Vegetable products,07,"Vegetables, roots, tubers"
+II,Vegetable products,08,Fruit and nuts
+II,Vegetable products,09,"Coffee, tea, spices"
+II,Vegetable products,10,"Cereals (rice, wheat, maize)"
+II,Vegetable products,11,"Flour, malt, starches"
+II,Vegetable products,12,"Oil seeds, grains, medicinal plants"
+II,Vegetable products,13,"Lac, gums, resins, vegetable extracts"
+II,Vegetable products,14,Vegetable plaiting materials
+III,Fats & oils,15,"Animal/vegetable fats, oils, waxes, refined oils"
+IV,"Prepared food, drink, tobacco",16,Preparations of meat/fish
+IV,"Prepared food, drink, tobacco",17,Sugar and confectionery
+IV,"Prepared food, drink, tobacco",18,Cocoa and chocolate
+IV,"Prepared food, drink, tobacco",19,"Cereal/flour preparations, pasta, bread, biscuits"
+IV,"Prepared food, drink, tobacco",20,Preparations of veg/fruit/nuts
+IV,"Prepared food, drink, tobacco",21,"Misc edible preparations (sauces, instant food)"
+IV,"Prepared food, drink, tobacco",22,"Beverages, spirits, vinegar"
+IV,"Prepared food, drink, tobacco",23,"Food industry residues, animal feed"
+IV,"Prepared food, drink, tobacco",24,Tobacco and manufactured tobacco
+V,Minerals,25,"Salt, sulphur, earths, stone, lime, cement"
+V,Minerals,26,"Ores, slag, ash"
+V,Minerals,27,"Mineral fuels, oils, petroleum, coal, bitumen"
+VI,Chemicals,28,Inorganic chemicals
+VI,Chemicals,29,Organic chemicals
+VI,Chemicals,30,Pharmaceutical products
+VI,Chemicals,31,Fertilisers
+VI,Chemicals,32,"Tanning/dyeing extracts, paints, inks"
+VI,Chemicals,33,"Essential oils, cosmetics, toiletries"
+VI,Chemicals,34,"Soap, detergents, waxes, candles"
+VI,Chemicals,35,"Glues, enzymes, modified starches"
+VI,Chemicals,36,"Explosives, matches, pyrotechnics"
+VI,Chemicals,37,Photographic / cinematographic goods
+VI,Chemicals,38,"Misc chemical products (disinfectants, insecticides)"
+VII,Plastics & rubber,39,Plastics and plastic articles
+VII,Plastics & rubber,40,Rubber and rubber articles
+VIII,Leather & furs,41,"Raw hides, skins, leather"
+VIII,Leather & furs,42,"Leather articles, handbags, saddlery"
+VIII,Leather & furs,43,Furskins and artificial fur
+IX,Wood & cork,44,"Wood and wood articles, charcoal"
+IX,Wood & cork,45,Cork and cork articles
+IX,Wood & cork,46,"Basketware, wickerwork"
+X,Paper,47,Pulp of wood or other fibres
+X,Paper,48,"Paper and paperboard, articles"
+X,Paper,49,"Printed books, newspapers, printed matter"
+XI,Textiles,50,Silk
+XI,Textiles,51,"Wool, animal hair"
+XI,Textiles,52,Cotton
+XI,Textiles,53,"Other vegetable textile fibres (jute, flax)"
+XI,Textiles,54,Man-made filaments
+XI,Textiles,55,Man-made staple fibres
+XI,Textiles,56,"Wadding, felt, nonwovens, ropes"
+XI,Textiles,57,Carpets
+XI,Textiles,58,"Special woven fabrics, lace, embroidery"
+XI,Textiles,59,Impregnated/coated textile fabrics
+XI,Textiles,60,Knitted or crocheted fabrics
+XI,Textiles,61,Knitted apparel
+XI,Textiles,62,Woven apparel
+XI,Textiles,63,"Other made-up textiles, rags"
+XII,Footwear & headgear,64,Footwear
+XII,Footwear & headgear,65,Headgear
+XII,Footwear & headgear,66,"Umbrellas, walking sticks"
+XII,Footwear & headgear,67,"Prepared feathers, artificial flowers, wigs"
+XIII,"Stone, ceramic, glass",68,"Stone, plaster, cement articles"
+XIII,"Stone, ceramic, glass",69,Ceramic products
+XIII,"Stone, ceramic, glass",70,Glass and glassware
+XIV,Gems & jewellery,71,"Pearls, precious/semi-precious stones, precious metals, jewellery, coin"
+XV,Base metals,72,Iron and steel
+XV,Base metals,73,Articles of iron or steel
+XV,Base metals,74,Copper and articles
+XV,Base metals,75,Nickel and articles
+XV,Base metals,76,Aluminium and articles
+XV,Base metals,78,Lead and articles
+XV,Base metals,79,Zinc and articles
+XV,Base metals,80,Tin and articles
+XV,Base metals,81,"Other base metals, cermets"
+XV,Base metals,82,"Tools, cutlery, spoons, forks"
+XV,Base metals,83,"Misc articles of base metal (locks, fittings)"
+XVI,Machinery & electrical,84,"Nuclear reactors, boilers, machinery, computers, engines"
+XVI,Machinery & electrical,85,"Electrical machinery, electronics, phones, TVs, motors"
+XVII,Transport,86,"Railway locomotives, rolling stock"
+XVII,Transport,87,"Motor vehicles, parts, two-wheelers, tractors"
+XVII,Transport,88,"Aircraft, spacecraft"
+XVII,Transport,89,"Ships, boats"
+XVIII,Instruments,90,"Optical, medical, measuring, precision instruments"
+XVIII,Instruments,91,Clocks and watches
+XVIII,Instruments,92,Musical instruments
+XIX,Arms,93,Arms and ammunition
+XX,Misc manufactures,94,"Furniture, bedding, lamps, prefab buildings"
+XX,Misc manufactures,95,"Toys, games, sports requisites"
+XX,Misc manufactures,96,"Misc manufactured articles (pens, lighters, brooms, sanitary)"
+XXI,Art & special,97,"Works of art, collectors' pieces, antiques"
+XXI,Art & special,98,"Project imports, laboratory chemicals, passenger baggage (customs special)"

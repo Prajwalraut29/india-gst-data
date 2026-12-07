@@ -1,0 +1,157 @@
+[
+  {
+    "sac": "9954",
+    "name": "Construction",
+    "examples": "Building, civil, completion, installation of buildings"
+  },
+  {
+    "sac": "9961",
+    "name": "Wholesale trade services",
+    "examples": "Wholesale on own account / fee"
+  },
+  {
+    "sac": "9962",
+    "name": "Retail trade services",
+    "examples": "Shop, e-commerce retail service"
+  },
+  {
+    "sac": "9963",
+    "name": "Accommodation, food & beverage",
+    "examples": "Hotels, restaurants, catering, canteen"
+  },
+  {
+    "sac": "9964",
+    "name": "Passenger transport",
+    "examples": "Rail, road, air, taxi, metro"
+  },
+  {
+    "sac": "9965",
+    "name": "Goods transport (GTA etc.)",
+    "examples": "Road freight, rail freight, pipeline"
+  },
+  {
+    "sac": "9966",
+    "name": "Rental of transport with operator",
+    "examples": "Cab with driver, crane with operator"
+  },
+  {
+    "sac": "9967",
+    "name": "Supporting transport",
+    "examples": "Cargo handling, storage, warehouse, airport/port"
+  },
+  {
+    "sac": "9968",
+    "name": "Postal & courier",
+    "examples": "Speed post, courier"
+  },
+  {
+    "sac": "9969",
+    "name": "Electricity, gas, water distribution",
+    "examples": "Utility distribution services"
+  },
+  {
+    "sac": "9971",
+    "name": "Financial & related",
+    "examples": "Banking, insurance, broking (many exemptions)"
+  },
+  {
+    "sac": "9972",
+    "name": "Real estate",
+    "examples": "Sale of buildings, property brokerage"
+  },
+  {
+    "sac": "9973",
+    "name": "Leasing / rental without operator",
+    "examples": "Car rental self-drive, equipment lease, IP royalty"
+  },
+  {
+    "sac": "9981",
+    "name": "Research & development",
+    "examples": "Natural sciences, social sciences R&D"
+  },
+  {
+    "sac": "9982",
+    "name": "Legal & accounting",
+    "examples": "Advocates, CA, bookkeeping, audit, tax"
+  },
+  {
+    "sac": "9983",
+    "name": "Other professional / technical / business",
+    "examples": "Consulting, IT, architecture, advertising, vet"
+  },
+  {
+    "sac": "9984",
+    "name": "Telecom, broadcasting, information",
+    "examples": "Mobile, internet, TV broadcast, online content"
+  },
+  {
+    "sac": "9985",
+    "name": "Support services",
+    "examples": "Manpower, security, cleaning, events, placement"
+  },
+  {
+    "sac": "9986",
+    "name": "Publishing, printing & reproduction",
+    "examples": "Publishing, printing services"
+  },
+  {
+    "sac": "9987",
+    "name": "Maintenance, repair & installation",
+    "examples": "AMC, repair of machinery/vehicles, installation"
+  },
+  {
+    "sac": "9988",
+    "name": "Job-work / manufacturing on other's goods",
+    "examples": "Job work on textiles, jewellery, engineering"
+  },
+  {
+    "sac": "9989",
+    "name": "Other manufacturing, printing, reproduction",
+    "examples": "Other contract manufacturing"
+  },
+  {
+    "sac": "9991",
+    "name": "Public administration & compulsory social security",
+    "examples": "Govt services (mostly out of GST / exempt)"
+  },
+  {
+    "sac": "9992",
+    "name": "Education",
+    "examples": "School, college, coaching (many exempt)"
+  },
+  {
+    "sac": "9993",
+    "name": "Human health & social care",
+    "examples": "Hospitals, clinics, diagnostics (many exempt)"
+  },
+  {
+    "sac": "9994",
+    "name": "Sewage, waste, sanitation, remediation",
+    "examples": "Waste collection, treatment"
+  },
+  {
+    "sac": "9995",
+    "name": "Membership organisations",
+    "examples": "Trade unions, professional bodies"
+  },
+  {
+    "sac": "9996",
+    "name": "Recreational, cultural, sporting",
+    "examples": "Cinema, sports, amusement"
+  },
+  {
+    "sac": "9997",
+    "name": "Other services",
+    "examples": "Personal care, laundry, funeral, other"
+  },
+  {
+    "sac": "9998",
+    "name": "Domestic services",
+    "examples": "Household staff (generally outside / exempt)"
+  },
+  {
+    "sac": "9999",
+    "name": "Extra-territorial organisations",
+    "examples": "UN and similar"
+  }
+]

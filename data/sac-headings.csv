@@ -1,0 +1,32 @@
+sac,name,examples
+9954,Construction,"Building, civil, completion, installation of buildings"
+9961,Wholesale trade services,Wholesale on own account / fee
+9962,Retail trade services,"Shop, e-commerce retail service"
+9963,"Accommodation, food & beverage","Hotels, restaurants, catering, canteen"
+9964,Passenger transport,"Rail, road, air, taxi, metro"
+9965,Goods transport (GTA etc.),"Road freight, rail freight, pipeline"
+9966,Rental of transport with operator,"Cab with driver, crane with operator"
+9967,Supporting transport,"Cargo handling, storage, warehouse, airport/port"
+9968,Postal & courier,"Speed post, courier"
+9969,"Electricity, gas, water distribution",Utility distribution services
+9971,Financial & related,"Banking, insurance, broking (many exemptions)"
+9972,Real estate,"Sale of buildings, property brokerage"
+9973,Leasing / rental without operator,"Car rental self-drive, equipment lease, IP royalty"
+9981,Research & development,"Natural sciences, social sciences R&D"
+9982,Legal & accounting,"Advocates, CA, bookkeeping, audit, tax"
+9983,Other professional / technical / business,"Consulting, IT, architecture, advertising, vet"
+9984,"Telecom, broadcasting, information","Mobile, internet, TV broadcast, online content"
+9985,Support services,"Manpower, security, cleaning, events, placement"
+9986,"Publishing, printing & reproduction","Publishing, printing services"
+9987,"Maintenance, repair & installation","AMC, repair of machinery/vehicles, installation"
+9988,Job-work / manufacturing on other's goods,"Job work on textiles, jewellery, engineering"
+9989,"Other manufacturing, printing, reproduction",Other contract manufacturing
+9991,Public administration & compulsory social security,Govt services (mostly out of GST / exempt)
+9992,Education,"School, college, coaching (many exempt)"
+9993,Human health & social care,"Hospitals, clinics, diagnostics (many exempt)"
+9994,"Sewage, waste, sanitation, remediation","Waste collection, treatment"
+9995,Membership organisations,"Trade unions, professional bodies"
+9996,"Recreational, cultural, sporting","Cinema, sports, amusement"
+9997,Other services,"Personal care, laundry, funeral, other"
+9998,Domestic services,Household staff (generally outside / exempt)
+9999,Extra-territorial organisations,UN and similar

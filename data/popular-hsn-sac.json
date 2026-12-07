@@ -1,0 +1,232 @@
+[
+  {
+    "type": "HSN",
+    "code": "1006",
+    "name": "Rice"
+  },
+  {
+    "type": "HSN",
+    "code": "1001",
+    "name": "Wheat"
+  },
+  {
+    "type": "HSN",
+    "code": "1101",
+    "name": "Wheat / atta flour"
+  },
+  {
+    "type": "HSN",
+    "code": "1701",
+    "name": "Sugar"
+  },
+  {
+    "type": "HSN",
+    "code": "0901",
+    "name": "Coffee"
+  },
+  {
+    "type": "HSN",
+    "code": "0902",
+    "name": "Tea"
+  },
+  {
+    "type": "HSN",
+    "code": "1507",
+    "name": "Edible vegetable oils"
+  },
+  {
+    "type": "HSN",
+    "code": "2106",
+    "name": "Packaged food / namkeen"
+  },
+  {
+    "type": "HSN",
+    "code": "3004",
+    "name": "Medicines (formulations)"
+  },
+  {
+    "type": "HSN",
+    "code": "3401",
+    "name": "Soap"
+  },
+  {
+    "type": "HSN",
+    "code": "3305",
+    "name": "Shampoo / hair preparations"
+  },
+  {
+    "type": "HSN",
+    "code": "3923",
+    "name": "Plastic articles / bottles"
+  },
+  {
+    "type": "HSN",
+    "code": "3924",
+    "name": "Plastic articles (household/tableware)"
+  },
+  {
+    "type": "HSN",
+    "code": "5208",
+    "name": "Cotton fabric"
+  },
+  {
+    "type": "HSN",
+    "code": "6109",
+    "name": "Knitted T-shirt / vest"
+  },
+  {
+    "type": "HSN",
+    "code": "6403",
+    "name": "Footwear with rubber/leather outer soles"
+  },
+  {
+    "type": "HSN",
+    "code": "2523",
+    "name": "Cement"
+  },
+  {
+    "type": "HSN",
+    "code": "7214",
+    "name": "Iron & steel bars / rods"
+  },
+  {
+    "type": "HSN",
+    "code": "8517",
+    "name": "Mobile / smartphone"
+  },
+  {
+    "type": "HSN",
+    "code": "8471",
+    "name": "Laptop / PC"
+  },
+  {
+    "type": "HSN",
+    "code": "8528",
+    "name": "Television receivers"
+  },
+  {
+    "type": "HSN",
+    "code": "8415",
+    "name": "Air conditioner (AC)"
+  },
+  {
+    "type": "HSN",
+    "code": "9403",
+    "name": "Furniture"
+  },
+  {
+    "type": "HSN",
+    "code": "7113",
+    "name": "Gold jewellery"
+  },
+  {
+    "type": "HSN",
+    "code": "8703",
+    "name": "Motor car"
+  },
+  {
+    "type": "HSN",
+    "code": "8711",
+    "name": "Two-wheeler (motorcycle)"
+  },
+  {
+    "type": "SAC",
+    "code": "995411",
+    "name": "Construction of building"
+  },
+  {
+    "type": "SAC",
+    "code": "996311",
+    "name": "Hotel accommodation"
+  },
+  {
+    "type": "SAC",
+    "code": "996331",
+    "name": "Restaurant (eating place)"
+  },
+  {
+    "type": "SAC",
+    "code": "996333",
+    "name": "Outdoor catering"
+  },
+  {
+    "type": "SAC",
+    "code": "996511",
+    "name": "Goods transport by road"
+  },
+  {
+    "type": "SAC",
+    "code": "996812",
+    "name": "Courier"
+  },
+  {
+    "type": "SAC",
+    "code": "996721",
+    "name": "Warehouse / storage"
+  },
+  {
+    "type": "SAC",
+    "code": "997212",
+    "name": "Renting immovable property (commercial)"
+  },
+  {
+    "type": "SAC",
+    "code": "9973",
+    "name": "Leasing / rental without operator"
+  },
+  {
+    "type": "SAC",
+    "code": "998212",
+    "name": "Legal advisory"
+  },
+  {
+    "type": "SAC",
+    "code": "998222",
+    "name": "Accounting / bookkeeping"
+  },
+  {
+    "type": "SAC",
+    "code": "998311",
+    "name": "Management consulting"
+  },
+  {
+    "type": "SAC",
+    "code": "998313",
+    "name": "IT design & development"
+  },
+  {
+    "type": "SAC",
+    "code": "998513",
+    "name": "Manpower supply"
+  },
+  {
+    "type": "SAC",
+    "code": "998525",
+    "name": "Security services"
+  },
+  {
+    "type": "SAC",
+    "code": "998532",
+    "name": "Housekeeping / cleaning"
+  },
+  {
+    "type": "SAC",
+    "code": "998711",
+    "name": "Repair & maintenance"
+  },
+  {
+    "type": "SAC",
+    "code": "998811",
+    "name": "Job work (manufacturing on other's goods)"
+  },
+  {
+    "type": "SAC",
+    "code": "9992",
+    "name": "Education (often exempt)"
+  },
+  {
+    "type": "SAC",
+    "code": "9993",
+    "name": "Healthcare (often exempt)"
+  }
+]

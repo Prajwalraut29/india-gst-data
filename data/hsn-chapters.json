@@ -1,0 +1,584 @@
+[
+  {
+    "section": "I",
+    "section_name": "Live animals & animal products",
+    "chapter": "01",
+    "chapter_name": "Live animals"
+  },
+  {
+    "section": "I",
+    "section_name": "Live animals & animal products",
+    "chapter": "02",
+    "chapter_name": "Meat and edible offal"
+  },
+  {
+    "section": "I",
+    "section_name": "Live animals & animal products",
+    "chapter": "03",
+    "chapter_name": "Fish, crustaceans, molluscs"
+  },
+  {
+    "section": "I",
+    "section_name": "Live animals & animal products",
+    "chapter": "04",
+    "chapter_name": "Dairy, eggs, honey, edible animal products"
+  },
+  {
+    "section": "I",
+    "section_name": "Live animals & animal products",
+    "chapter": "05",
+    "chapter_name": "Other animal products (hair, bones, ivory raw, etc.)"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "06",
+    "chapter_name": "Live plants, cut flowers"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "07",
+    "chapter_name": "Vegetables, roots, tubers"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "08",
+    "chapter_name": "Fruit and nuts"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "09",
+    "chapter_name": "Coffee, tea, spices"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "10",
+    "chapter_name": "Cereals (rice, wheat, maize)"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "11",
+    "chapter_name": "Flour, malt, starches"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "12",
+    "chapter_name": "Oil seeds, grains, medicinal plants"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "13",
+    "chapter_name": "Lac, gums, resins, vegetable extracts"
+  },
+  {
+    "section": "II",
+    "section_name": "Vegetable products",
+    "chapter": "14",
+    "chapter_name": "Vegetable plaiting materials"
+  },
+  {
+    "section": "III",
+    "section_name": "Fats & oils",
+    "chapter": "15",
+    "chapter_name": "Animal/vegetable fats, oils, waxes, refined oils"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "16",
+    "chapter_name": "Preparations of meat/fish"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "17",
+    "chapter_name": "Sugar and confectionery"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "18",
+    "chapter_name": "Cocoa and chocolate"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "19",
+    "chapter_name": "Cereal/flour preparations, pasta, bread, biscuits"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "20",
+    "chapter_name": "Preparations of veg/fruit/nuts"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "21",
+    "chapter_name": "Misc edible preparations (sauces, instant food)"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "22",
+    "chapter_name": "Beverages, spirits, vinegar"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "23",
+    "chapter_name": "Food industry residues, animal feed"
+  },
+  {
+    "section": "IV",
+    "section_name": "Prepared food, drink, tobacco",
+    "chapter": "24",
+    "chapter_name": "Tobacco and manufactured tobacco"
+  },
+  {
+    "section": "V",
+    "section_name": "Minerals",
+    "chapter": "25",
+    "chapter_name": "Salt, sulphur, earths, stone, lime, cement"
+  },
+  {
+    "section": "V",
+    "section_name": "Minerals",
+    "chapter": "26",
+    "chapter_name": "Ores, slag, ash"
+  },
+  {
+    "section": "V",
+    "section_name": "Minerals",
+    "chapter": "27",
+    "chapter_name": "Mineral fuels, oils, petroleum, coal, bitumen"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "28",
+    "chapter_name": "Inorganic chemicals"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "29",
+    "chapter_name": "Organic chemicals"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "30",
+    "chapter_name": "Pharmaceutical products"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "31",
+    "chapter_name": "Fertilisers"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "32",
+    "chapter_name": "Tanning/dyeing extracts, paints, inks"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "33",
+    "chapter_name": "Essential oils, cosmetics, toiletries"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "34",
+    "chapter_name": "Soap, detergents, waxes, candles"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "35",
+    "chapter_name": "Glues, enzymes, modified starches"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "36",
+    "chapter_name": "Explosives, matches, pyrotechnics"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "37",
+    "chapter_name": "Photographic / cinematographic goods"
+  },
+  {
+    "section": "VI",
+    "section_name": "Chemicals",
+    "chapter": "38",
+    "chapter_name": "Misc chemical products (disinfectants, insecticides)"
+  },
+  {
+    "section": "VII",
+    "section_name": "Plastics & rubber",
+    "chapter": "39",
+    "chapter_name": "Plastics and plastic articles"
+  },
+  {
+    "section": "VII",
+    "section_name": "Plastics & rubber",
+    "chapter": "40",
+    "chapter_name": "Rubber and rubber articles"
+  },
+  {
+    "section": "VIII",
+    "section_name": "Leather & furs",
+    "chapter": "41",
+    "chapter_name": "Raw hides, skins, leather"
+  },
+  {
+    "section": "VIII",
+    "section_name": "Leather & furs",
+    "chapter": "42",
+    "chapter_name": "Leather articles, handbags, saddlery"
+  },
+  {
+    "section": "VIII",
+    "section_name": "Leather & furs",
+    "chapter": "43",
+    "chapter_name": "Furskins and artificial fur"
+  },
+  {
+    "section": "IX",
+    "section_name": "Wood & cork",
+    "chapter": "44",
+    "chapter_name": "Wood and wood articles, charcoal"
+  },
+  {
+    "section": "IX",
+    "section_name": "Wood & cork",
+    "chapter": "45",
+    "chapter_name": "Cork and cork articles"
+  },
+  {
+    "section": "IX",
+    "section_name": "Wood & cork",
+    "chapter": "46",
+    "chapter_name": "Basketware, wickerwork"
+  },
+  {
+    "section": "X",
+    "section_name": "Paper",
+    "chapter": "47",
+    "chapter_name": "Pulp of wood or other fibres"
+  },
+  {
+    "section": "X",
+    "section_name": "Paper",
+    "chapter": "48",
+    "chapter_name": "Paper and paperboard, articles"
+  },
+  {
+    "section": "X",
+    "section_name": "Paper",
+    "chapter": "49",
+    "chapter_name": "Printed books, newspapers, printed matter"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "50",
+    "chapter_name": "Silk"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "51",
+    "chapter_name": "Wool, animal hair"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "52",
+    "chapter_name": "Cotton"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "53",
+    "chapter_name": "Other vegetable textile fibres (jute, flax)"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "54",
+    "chapter_name": "Man-made filaments"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "55",
+    "chapter_name": "Man-made staple fibres"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "56",
+    "chapter_name": "Wadding, felt, nonwovens, ropes"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "57",
+    "chapter_name": "Carpets"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "58",
+    "chapter_name": "Special woven fabrics, lace, embroidery"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "59",
+    "chapter_name": "Impregnated/coated textile fabrics"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "60",
+    "chapter_name": "Knitted or crocheted fabrics"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "61",
+    "chapter_name": "Knitted apparel"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "62",
+    "chapter_name": "Woven apparel"
+  },
+  {
+    "section": "XI",
+    "section_name": "Textiles",
+    "chapter": "63",
+    "chapter_name": "Other made-up textiles, rags"
+  },
+  {
+    "section": "XII",
+    "section_name": "Footwear & headgear",
+    "chapter": "64",
+    "chapter_name": "Footwear"
+  },
+  {
+    "section": "XII",
+    "section_name": "Footwear & headgear",
+    "chapter": "65",
+    "chapter_name": "Headgear"
+  },
+  {
+    "section": "XII",
+    "section_name": "Footwear & headgear",
+    "chapter": "66",
+    "chapter_name": "Umbrellas, walking sticks"
+  },
+  {
+    "section": "XII",
+    "section_name": "Footwear & headgear",
+    "chapter": "67",
+    "chapter_name": "Prepared feathers, artificial flowers, wigs"
+  },
+  {
+    "section": "XIII",
+    "section_name": "Stone, ceramic, glass",
+    "chapter": "68",
+    "chapter_name": "Stone, plaster, cement articles"
+  },
+  {
+    "section": "XIII",
+    "section_name": "Stone, ceramic, glass",
+    "chapter": "69",
+    "chapter_name": "Ceramic products"
+  },
+  {
+    "section": "XIII",
+    "section_name": "Stone, ceramic, glass",
+    "chapter": "70",
+    "chapter_name": "Glass and glassware"
+  },
+  {
+    "section": "XIV",
+    "section_name": "Gems & jewellery",
+    "chapter": "71",
+    "chapter_name": "Pearls, precious/semi-precious stones, precious metals, jewellery, coin"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "72",
+    "chapter_name": "Iron and steel"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "73",
+    "chapter_name": "Articles of iron or steel"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "74",
+    "chapter_name": "Copper and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "75",
+    "chapter_name": "Nickel and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "76",
+    "chapter_name": "Aluminium and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "78",
+    "chapter_name": "Lead and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "79",
+    "chapter_name": "Zinc and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "80",
+    "chapter_name": "Tin and articles"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "81",
+    "chapter_name": "Other base metals, cermets"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "82",
+    "chapter_name": "Tools, cutlery, spoons, forks"
+  },
+  {
+    "section": "XV",
+    "section_name": "Base metals",
+    "chapter": "83",
+    "chapter_name": "Misc articles of base metal (locks, fittings)"
+  },
+  {
+    "section": "XVI",
+    "section_name": "Machinery & electrical",
+    "chapter": "84",
+    "chapter_name": "Nuclear reactors, boilers, machinery, computers, engines"
+  },
+  {
+    "section": "XVI",
+    "section_name": "Machinery & electrical",
+    "chapter": "85",
+    "chapter_name": "Electrical machinery, electronics, phones, TVs, motors"
+  },
+  {
+    "section": "XVII",
+    "section_name": "Transport",
+    "chapter": "86",
+    "chapter_name": "Railway locomotives, rolling stock"
+  },
+  {
+    "section": "XVII",
+    "section_name": "Transport",
+    "chapter": "87",
+    "chapter_name": "Motor vehicles, parts, two-wheelers, tractors"
+  },
+  {
+    "section": "XVII",
+    "section_name": "Transport",
+    "chapter": "88",
+    "chapter_name": "Aircraft, spacecraft"
+  },
+  {
+    "section": "XVII",
+    "section_name": "Transport",
+    "chapter": "89",
+    "chapter_name": "Ships, boats"
+  },
+  {
+    "section": "XVIII",
+    "section_name": "Instruments",
+    "chapter": "90",
+    "chapter_name": "Optical, medical, measuring, precision instruments"
+  },
+  {
+    "section": "XVIII",
+    "section_name": "Instruments",
+    "chapter": "91",
+    "chapter_name": "Clocks and watches"
+  },
+  {
+    "section": "XVIII",
+    "section_name": "Instruments",
+    "chapter": "92",
+    "chapter_name": "Musical instruments"
+  },
+  {
+    "section": "XIX",
+    "section_name": "Arms",
+    "chapter": "93",
+    "chapter_name": "Arms and ammunition"
+  },
+  {
+    "section": "XX",
+    "section_name": "Misc manufactures",
+    "chapter": "94",
+    "chapter_name": "Furniture, bedding, lamps, prefab buildings"
+  },
+  {
+    "section": "XX",
+    "section_name": "Misc manufactures",
+    "chapter": "95",
+    "chapter_name": "Toys, games, sports requisites"
+  },
+  {
+    "section": "XX",
+    "section_name": "Misc manufactures",
+    "chapter": "96",
+    "chapter_name": "Misc manufactured articles (pens, lighters, brooms, sanitary)"
+  },
+  {
+    "section": "XXI",
+    "section_name": "Art & special",
+    "chapter": "97",
+    "chapter_name": "Works of art, collectors' pieces, antiques"
+  },
+  {
+    "section": "XXI",
+    "section_name": "Art & special",
+    "chapter": "98",
+    "chapter_name": "Project imports, laboratory chemicals, passenger baggage (customs special)"
+  }
+]

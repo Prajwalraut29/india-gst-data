@@ -1,0 +1,146 @@
+[
+  {
+    "gst_state_code": "01",
+    "state": "Jammu & Kashmir"
+  },
+  {
+    "gst_state_code": "02",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "gst_state_code": "03",
+    "state": "Punjab"
+  },
+  {
+    "gst_state_code": "04",
+    "state": "Chandigarh"
+  },
+  {
+    "gst_state_code": "05",
+    "state": "Uttarakhand"
+  },
+  {
+    "gst_state_code": "06",
+    "state": "Haryana"
+  },
+  {
+    "gst_state_code": "07",
+    "state": "Delhi"
+  },
+  {
+    "gst_state_code": "08",
+    "state": "Rajasthan"
+  },
+  {
+    "gst_state_code": "09",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "gst_state_code": "10",
+    "state": "Bihar"
+  },
+  {
+    "gst_state_code": "11",
+    "state": "Sikkim"
+  },
+  {
+    "gst_state_code": "12",
+    "state": "Arunachal Pradesh"
+  },
+  {
+    "gst_state_code": "13",
+    "state": "Nagaland"
+  },
+  {
+    "gst_state_code": "14",
+    "state": "Manipur"
+  },
+  {
+    "gst_state_code": "15",
+    "state": "Mizoram"
+  },
+  {
+    "gst_state_code": "16",
+    "state": "Tripura"
+  },
+  {
+    "gst_state_code": "17",
+    "state": "Meghalaya"
+  },
+  {
+    "gst_state_code": "18",
+    "state": "Assam"
+  },
+  {
+    "gst_state_code": "19",
+    "state": "West Bengal"
+  },
+  {
+    "gst_state_code": "20",
+    "state": "Jharkhand"
+  },
+  {
+    "gst_state_code": "21",
+    "state": "Odisha"
+  },
+  {
+    "gst_state_code": "22",
+    "state": "Chhattisgarh"
+  },
+  {
+    "gst_state_code": "23",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "gst_state_code": "24",
+    "state": "Gujarat"
+  },
+  {
+    "gst_state_code": "26",
+    "state": "Dadra & Nagar Haveli and Daman & Diu"
+  },
+  {
+    "gst_state_code": "27",
+    "state": "Maharashtra"
+  },
+  {
+    "gst_state_code": "29",
+    "state": "Karnataka"
+  },
+  {
+    "gst_state_code": "30",
+    "state": "Goa"
+  },
+  {
+    "gst_state_code": "31",
+    "state": "Lakshadweep"
+  },
+  {
+    "gst_state_code": "32",
+    "state": "Kerala"
+  },
+  {
+    "gst_state_code": "33",
+    "state": "Tamil Nadu"
+  },
+  {
+    "gst_state_code": "34",
+    "state": "Puducherry"
+  },
+  {
+    "gst_state_code": "35",
+    "state": "Andaman & Nicobar Islands"
+  },
+  {
+    "gst_state_code": "36",
+    "state": "Telangana"
+  },
+  {
+    "gst_state_code": "37",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "gst_state_code": "38",
+    "state": "Ladakh"
+  }
+]
