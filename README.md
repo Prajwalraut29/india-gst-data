@@ -1,11 +1,16 @@
 # india-gst: GSTIN validator, GST calculator & e-way bill limits for India
 
-[![npm](https://img.shields.io/npm/v/india-gst.svg)](https://www.npmjs.com/package/india-gst)
-
 A zero-dependency JavaScript package **and** free JSON/CSV GST data for India.
 
 ```bash
-npm install india-gst
+npm install github:Prajwalraut29/india-gst-data
+```
+
+Or load the data straight from the free jsDelivr CDN, with no install:
+
+```
+https://cdn.jsdelivr.net/gh/Prajwalraut29/india-gst-data/data/eway-bill-limits.json
+https://cdn.jsdelivr.net/gh/Prajwalraut29/india-gst-data/data/gst-state-codes.json
 ```
 
 ```js
